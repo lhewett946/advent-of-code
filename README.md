@@ -8,8 +8,9 @@ These are my [Advent of Code](https://adventofcode.com/) solutions.
 ```
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
+2. Obtain your session cookie for the [Advent of Code](https://adventofcode.com/) website and save it at `~/.config/aocd/token`. This allows your personalised puzzle inputs to be downloaded automatically.
 
-2. Run main program
+3. Run main program
 ```
 uv run advent-of-code
 ```

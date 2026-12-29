@@ -7,7 +7,9 @@ authors = [
     { name = "lhewett946", email = "7888370+lhewett946@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "advent-of-code-data>=2.2.1",
+]
 
 [project.scripts]
 advent-of-code = "advent_of_code:main"
