@@ -9,3 +9,5 @@ class solutions:
       day_one = day1()
       print ("Running Day 1, Part 1")
       day_one.part1()
+      print ("Running Day 1, Part 2")
+      day_one.part2()
