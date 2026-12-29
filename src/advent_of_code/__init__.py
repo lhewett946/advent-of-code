@@ -1,6 +1,5 @@
-from aocd import get_data
+from advent_of_code import AoC_2015
 
 def main() -> None:
-    print("Hello from advent-of-code!")
-    data = get_data(day=1, year=2020)
-    print(data)
+    sols2015 = AoC_2015.solutions()
+    sols2015.main()

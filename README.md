@@ -14,3 +14,8 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 uv run advent-of-code
 ```
+
+4. Run unit tests
+```
+uv run pytest
+```
