@@ -20,6 +20,14 @@ class day2:
          paper_needed += present.calculate_surface_area() + present.find_smallest_side_area()
       print("Square feet of wrapping paper: ", paper_needed)
       return paper_needed
+
+   def part2(self):
+      self.parse_data()
+      ribbon_needed = 0
+      for present in self.presents:
+         ribbon_needed += present.find_smallest_side_perimeter() + present.calculate_volume()
+      print("Feet of ribbon needed: ", ribbon_needed)
+      return ribbon_needed
          
 
          

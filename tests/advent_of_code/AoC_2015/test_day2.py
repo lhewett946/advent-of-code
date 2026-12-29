@@ -13,3 +13,11 @@ def test_part1(monkeypatch):
    assert d2.part1() == 58
    monkeypatch.setattr(d2, 'data', '1x1x10')
    assert d2.part1() == 43
+
+def test_part2(monkeypatch):
+   d2 = day2.day2()
+   # Test cases for part2 from the website
+   monkeypatch.setattr(d2, 'data', '2x3x4')
+   assert d2.part2() == 34
+   monkeypatch.setattr(d2, 'data', '1x1x10')
+   assert d2.part2() == 14

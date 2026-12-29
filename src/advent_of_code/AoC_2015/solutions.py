@@ -18,5 +18,7 @@ class solutions:
             day_two = day2()
             print ("Running Day 2, Part 1")
             day_two.part1()
+            print ("Running Day 2, Part 2")
+            day_two.part2()
          case _:
             print ("Day not found")
