@@ -1,0 +1,17 @@
+name: Run unit testing
+
+on: [push]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up UV environment
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Run tests
+        run: |
+          uv run pytest
